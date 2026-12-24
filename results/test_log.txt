@@ -4,16 +4,17 @@ cachedir: .pytest_cache
 rootdir: C:\Users\LENOVO-PC\ATTT-detai16
 configfile: pytest.ini
 plugins: anyio-4.13.0, langsmith-0.7.30
-collecting ... collected 8 items
+collecting ... collected 9 items
 
-tests/test_packet.py::test_giai_ma_dung[1] PASSED                        [ 12%]
-tests/test_packet.py::test_giai_ma_dung[2] PASSED                        [ 25%]
-tests/test_packet.py::test_sua_mot_bit_bi_tu_choi[1] PASSED              [ 37%]
-tests/test_packet.py::test_sua_mot_bit_bi_tu_choi[2] PASSED              [ 50%]
-tests/test_packet.py::test_sai_khoa[1] PASSED                            [ 62%]
-tests/test_packet.py::test_sai_khoa[2] PASSED                            [ 75%]
-tests/test_packet.py::test_goi_bi_cat[1] PASSED                          [ 87%]
-tests/test_packet.py::test_goi_bi_cat[2] PASSED                          [100%]
+tests/test_packet.py::test_giai_ma_dung[1] PASSED                        [ 11%]
+tests/test_packet.py::test_giai_ma_dung[2] PASSED                        [ 22%]
+tests/test_packet.py::test_sua_mot_bit_bi_tu_choi[1] PASSED              [ 33%]
+tests/test_packet.py::test_sua_mot_bit_bi_tu_choi[2] PASSED              [ 44%]
+tests/test_packet.py::test_sai_khoa[1] PASSED                            [ 55%]
+tests/test_packet.py::test_sai_khoa[2] PASSED                            [ 66%]
+tests/test_packet.py::test_goi_bi_cat[1] PASSED                          [ 77%]
+tests/test_packet.py::test_goi_bi_cat[2] PASSED                          [ 88%]
+tests/test_packet.py::test_vector_rfc8439 PASSED                         [100%]
 
 ============================== warnings summary ===============================
 ..\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\anyio\pytest_plugin.py:14
@@ -24,4 +25,4 @@ tests/test_packet.py::test_goi_bi_cat[2] PASSED                          [100%]
     from _pytest.python import CallSpec2
 
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
-======================== 8 passed, 1 warning in 0.14s =========================
+======================== 9 passed, 1 warning in 0.07s =========================

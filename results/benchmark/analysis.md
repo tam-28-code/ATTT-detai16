@@ -44,5 +44,5 @@ chặt hơn nếu dùng cho công bố đòi hỏi độ chính xác cao.
 
 Đơn vị thập phân; độ trễ là trung vị các trung bình batch. Thông lượng dùng số
 byte bản rõ. Đây là phép đo API AEAD trong RAM, gồm cấp phát đầu ra, không gồm
-định dạng gói, tạo khóa/nonce hoặc I/O. Chi tiết ở
-[tài liệu phương pháp](../../docs/hieu_nang_huu_duy.md).
+định dạng gói, tạo khóa/nonce hoặc I/O. Cấu hình thực đo được lưu trong
+[`metadata.json`](metadata.json); hướng dẫn chạy lại có trong [README](../../README.md).

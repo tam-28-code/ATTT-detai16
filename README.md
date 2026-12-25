@@ -53,7 +53,6 @@ Chạy thử nhanh, lưu ở thư mục riêng để giữ kết quả đầy đ
 Trên CPU không phải x86/x64, dùng `--modes auto` và không diễn giải là đã đo tắt tăng tốc.
 Nếu máy chỉ có Python launcher, có thể dùng `py` thay cho `python` khi tạo môi trường.
 
-- [Lý thuyết, phương pháp đo và giới hạn](docs/hieu_nang_huu_duy.md).
 - [Bảng kết quả đầy đủ](results/benchmark/summary.md).
 - [Nhận xét số liệu và độ biến động của lần đo](results/benchmark/analysis.md).
 - [Số liệu gốc](results/benchmark/raw.csv), [bảng CSV](results/benchmark/summary.csv).

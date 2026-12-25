@@ -1,5 +1,7 @@
 __pycache__/
 .pytest_cache/
+.pytest_tmp/
+.matplotlib/
 .venv/
 counter.txt
 *.key

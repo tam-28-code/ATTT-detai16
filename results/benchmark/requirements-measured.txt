@@ -1,0 +1,5 @@
+# Direct dependencies used for the recorded run (Python 3.12.14)
+cryptography==50.0.2
+pytest==9.2.0
+pandas==3.0.1
+matplotlib==3.11.2

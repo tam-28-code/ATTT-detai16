@@ -1,0 +1,36 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.14, pytest-9.2.0, pluggy-1.7.0 -- D:\year 3\ATTT\ATTT-detai16\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\year 3\ATTT\ATTT-detai16
+configfile: pytest.ini
+collecting ... collected 27 items
+
+tests/test_benchmark.py::test_explicit_size_units[1KB-1000] PASSED       [  3%]
+tests/test_benchmark.py::test_explicit_size_units[100MB-100000000] PASSED [  7%]
+tests/test_benchmark.py::test_explicit_size_units[1KiB-1024] PASSED      [ 11%]
+tests/test_benchmark.py::test_explicit_size_units[ 2 mib -2097152] PASSED [ 14%]
+tests/test_benchmark.py::test_reject_invalid_sizes[0] PASSED             [ 18%]
+tests/test_benchmark.py::test_reject_invalid_sizes[-1KB] PASSED          [ 22%]
+tests/test_benchmark.py::test_reject_invalid_sizes[NaN] PASSED           [ 25%]
+tests/test_benchmark.py::test_reject_invalid_sizes[101MiB] PASSED        [ 29%]
+tests/test_benchmark.py::test_reject_invalid_sizes[1GB] PASSED           [ 33%]
+tests/test_benchmark.py::test_reject_invalid_sizes[] PASSED              [ 37%]
+tests/test_benchmark.py::test_mode_overrides_are_isolated PASSED         [ 40%]
+tests/test_benchmark.py::test_roundtrip_and_unique_encryption_nonces[encrypt-AESGCM] PASSED [ 44%]
+tests/test_benchmark.py::test_roundtrip_and_unique_encryption_nonces[encrypt-ChaCha20Poly1305] PASSED [ 48%]
+tests/test_benchmark.py::test_roundtrip_and_unique_encryption_nonces[decrypt-AESGCM] PASSED [ 51%]
+tests/test_benchmark.py::test_roundtrip_and_unique_encryption_nonces[decrypt-ChaCha20Poly1305] PASSED [ 55%]
+tests/test_benchmark.py::test_summary_uses_per_operation_time_and_decimal_throughput PASSED [ 59%]
+tests/test_benchmark.py::test_bad_output_aborts_measurement_and_restores_gc PASSED [ 62%]
+tests/test_benchmark.py::test_cli_workers_and_exported_results PASSED    [ 66%]
+tests/test_packet.py::test_giai_ma_dung[1] PASSED                        [ 70%]
+tests/test_packet.py::test_giai_ma_dung[2] PASSED                        [ 74%]
+tests/test_packet.py::test_sua_mot_bit_bi_tu_choi[1] PASSED              [ 77%]
+tests/test_packet.py::test_sua_mot_bit_bi_tu_choi[2] PASSED              [ 81%]
+tests/test_packet.py::test_sai_khoa[1] PASSED                            [ 85%]
+tests/test_packet.py::test_sai_khoa[2] PASSED                            [ 88%]
+tests/test_packet.py::test_goi_bi_cat[1] PASSED                          [ 92%]
+tests/test_packet.py::test_goi_bi_cat[2] PASSED                          [ 96%]
+tests/test_packet.py::test_vector_rfc8439 PASSED                         [100%]
+
+============================= 27 passed in 1.52s ==============================

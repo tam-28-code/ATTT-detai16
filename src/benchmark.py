@@ -1,9 +1,3 @@
-"""Measure AEAD performance; run as ``python src/benchmark.py --help``.
-
-Keep cryptography imports inside the worker: OpenSSL reads CPU capability
-overrides during initialization, so each mode needs a fresh interpreter.
-"""
-
 import argparse
 import csv
 import gc
@@ -48,7 +42,7 @@ def worker_environment(mode, machine=None):
     if mode == "aes_hw_disabled" and machine not in {"amd64", "x86_64", "x86", "i386", "i686"}:
         raise ValueError("aes_hw_disabled requires x86/x64; use --modes auto on this CPU")
     env = os.environ.copy()
-    # Remove inherited masks so 'auto' really uses normal CPU detection.
+
     env.pop("OPENSSL_ia32cap", None)
     if mode == "aes_hw_disabled":
         env["OPENSSL_ia32cap"] = AES_CAP_MASK
@@ -80,13 +74,7 @@ def environment_info():
 
 
 def benchmark_case(factory, size, operation, samples, warmup, target_ms):
-    """Return batch timings, checking outputs outside every timed batch.
 
-    A fresh random 256-bit key is used per case. Encryption nonces are unique
-    across setup, warm-up, calibration and samples, without timing their creation.
-    Repeated decryption of one authenticated ciphertext does not reuse encryption
-    nonces. Input/output allocation inside the AEAD API remains part of timing.
-    """
     cipher = factory(os.urandom(32))
     plaintext = b"\xa5" * size
     counter = itertools.count()
@@ -121,7 +109,7 @@ def benchmark_case(factory, size, operation, samples, warmup, target_ms):
         for _ in range(warmup):
             batch(1)
         calibration_ns = batch(1)
-        # Bound loop overhead and work per batch; never retain a batch of 100 MB outputs.
+
         max_batch = max(1, min(4096, 128_000_000 // size))
         iterations = max(1, min(max_batch, math.ceil(target_ms * 1e6 / calibration_ns)))
         return [{"sample": i + 1, "iterations": iterations, "elapsed_ns": batch(iterations)}
@@ -210,7 +198,7 @@ def write_results(output, metadata, rows, summary):
 
 
 def plot_results(output, summary):
-    # Stay inside the benchmark module; plot.py belongs to the nonce assignment.
+
     os.environ.setdefault("MPLCONFIGDIR", str(output / ".matplotlib"))
     import matplotlib
     matplotlib.use("Agg")
@@ -273,7 +261,7 @@ def main(argv=None):
     }
     rows = []
     for run in range(1, args.runs + 1):
-        # Alternate mode/algorithm order to reduce systematic ordering bias.
+
         for mode in (modes if run % 2 else modes[::-1]):
             config = {"run": run, "mode": mode, "sizes": sizes, "samples": args.samples,
                       "warmup": args.warmup, "target_ms": args.target_ms}

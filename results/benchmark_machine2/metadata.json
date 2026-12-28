@@ -1,0 +1,148 @@
+{
+  "started_utc": "2026-12-28T19:06:09.034287+00:00",
+  "configuration": {
+    "sizes_bytes": [
+      1000,
+      4000,
+      16000,
+      64000,
+      256000,
+      1000000,
+      4000000,
+      16000000,
+      64000000,
+      100000000
+    ],
+    "modes": [
+      "auto",
+      "aes_hw_disabled"
+    ],
+    "runs": 3,
+    "samples": 7,
+    "warmup": 2,
+    "target_ms": 20,
+    "key_bits": 256,
+    "nonce_bytes": 12,
+    "tag_bytes": 16,
+    "aad_bytes": 32
+  },
+  "inherited_openssl_ia32cap": null,
+  "invocation": [
+    "D:\\Baitap\\AnToanThongTIn\\ATTT-detai16\\.venv\\Scripts\\python.exe",
+    "D:\\Baitap\\AnToanThongTIn\\ATTT-detai16\\src\\benchmark.py",
+    "--output",
+    "results/benchmark_machine2",
+    "--plot"
+  ],
+  "workers": [
+    {
+      "run": 1,
+      "mode": "auto",
+      "environment": {
+        "python": "3.14.7",
+        "platform": "Windows-11-10.0.26300-SP0",
+        "machine": "AMD64",
+        "cpu": "12th Gen Intel(R) Core(TM) i5-12450H",
+        "logical_cpus": 12,
+        "cryptography": "51.0.1",
+        "openssl": "OpenSSL 4.1.1 1 Dec 2026",
+        "openssl_ia32cap": null,
+        "openssl_conf": null,
+        "openssl_modules": null,
+        "timer": "perf_counter_ns",
+        "timer_resolution_s": 1e-07
+      }
+    },
+    {
+      "run": 1,
+      "mode": "aes_hw_disabled",
+      "environment": {
+        "python": "3.14.7",
+        "platform": "Windows-11-10.0.26300-SP0",
+        "machine": "AMD64",
+        "cpu": "12th Gen Intel(R) Core(TM) i5-12450H",
+        "logical_cpus": 12,
+        "cryptography": "51.0.1",
+        "openssl": "OpenSSL 4.1.1 1 Dec 2026",
+        "openssl_ia32cap": "~0x200000200000000:~0x60000000000:~0x0:~0x0:~0x0",
+        "openssl_conf": null,
+        "openssl_modules": null,
+        "timer": "perf_counter_ns",
+        "timer_resolution_s": 1e-07
+      }
+    },
+    {
+      "run": 2,
+      "mode": "aes_hw_disabled",
+      "environment": {
+        "python": "3.14.7",
+        "platform": "Windows-11-10.0.26300-SP0",
+        "machine": "AMD64",
+        "cpu": "12th Gen Intel(R) Core(TM) i5-12450H",
+        "logical_cpus": 12,
+        "cryptography": "51.0.1",
+        "openssl": "OpenSSL 4.1.1 1 Dec 2026",
+        "openssl_ia32cap": "~0x200000200000000:~0x60000000000:~0x0:~0x0:~0x0",
+        "openssl_conf": null,
+        "openssl_modules": null,
+        "timer": "perf_counter_ns",
+        "timer_resolution_s": 1e-07
+      }
+    },
+    {
+      "run": 2,
+      "mode": "auto",
+      "environment": {
+        "python": "3.14.7",
+        "platform": "Windows-11-10.0.26300-SP0",
+        "machine": "AMD64",
+        "cpu": "12th Gen Intel(R) Core(TM) i5-12450H",
+        "logical_cpus": 12,
+        "cryptography": "51.0.1",
+        "openssl": "OpenSSL 4.1.1 1 Dec 2026",
+        "openssl_ia32cap": null,
+        "openssl_conf": null,
+        "openssl_modules": null,
+        "timer": "perf_counter_ns",
+        "timer_resolution_s": 1e-07
+      }
+    },
+    {
+      "run": 3,
+      "mode": "auto",
+      "environment": {
+        "python": "3.14.7",
+        "platform": "Windows-11-10.0.26300-SP0",
+        "machine": "AMD64",
+        "cpu": "12th Gen Intel(R) Core(TM) i5-12450H",
+        "logical_cpus": 12,
+        "cryptography": "51.0.1",
+        "openssl": "OpenSSL 4.1.1 1 Dec 2026",
+        "openssl_ia32cap": null,
+        "openssl_conf": null,
+        "openssl_modules": null,
+        "timer": "perf_counter_ns",
+        "timer_resolution_s": 1e-07
+      }
+    },
+    {
+      "run": 3,
+      "mode": "aes_hw_disabled",
+      "environment": {
+        "python": "3.14.7",
+        "platform": "Windows-11-10.0.26300-SP0",
+        "machine": "AMD64",
+        "cpu": "12th Gen Intel(R) Core(TM) i5-12450H",
+        "logical_cpus": 12,
+        "cryptography": "51.0.1",
+        "openssl": "OpenSSL 4.1.1 1 Dec 2026",
+        "openssl_ia32cap": "~0x200000200000000:~0x60000000000:~0x0:~0x0:~0x0",
+        "openssl_conf": null,
+        "openssl_modules": null,
+        "timer": "perf_counter_ns",
+        "timer_resolution_s": 1e-07
+      }
+    }
+  ],
+  "finished_utc": "2026-12-28T19:08:56.436796+00:00"
+}
